@@ -1,0 +1,23 @@
+{
+  "name": "whatsapp-messenger",
+  "version": "1.0.0",
+  "description": "A Node.js WhatsApp messenger that receives messages and sends 'hi' as response",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test-config": "node test-config.js"
+  },
+  "keywords": ["whatsapp", "messenger", "nodejs", "webhook"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
